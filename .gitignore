@@ -1,0 +1,28 @@
+# Secrets and local environment
+.env
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Generated report output from local runs
+output/
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

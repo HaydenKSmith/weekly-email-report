@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weekly operations report</title>
+</head>
+<body style="margin:0;padding:0;background:#f4f7f8;font-family:Arial,Helvetica,sans-serif;color:#1f2933;">
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f4f7f8;padding:24px 0;">
+    <tr>
+      <td align="center">
+        <table role="presentation" width="680" cellpadding="0" cellspacing="0" style="background:#ffffff;border:1px solid #d9e2ec;">
+          <tr>
+            <td style="background:#0f6c6c;color:#ffffff;padding:24px 28px;">
+              <div style="font-size:13px;letter-spacing:0.08em;text-transform:uppercase;">Operations</div>
+              <h1 style="margin:6px 0 0;font-size:24px;font-weight:bold;">Weekly operations report</h1>
+              <p style="margin:8px 0 0;font-size:14px;">{{ week_start }} – {{ week_ending }}</p>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:24px 28px 8px;">
+              <p style="margin:0 0 16px;font-size:14px;line-height:1.5;">
+                Headline figures for the week ending {{ week_ending }}, compared with the week ending {{ previous_week_ending }}.
+                An Excel workbook with the full KPI table, issue breakdown, and work-order list is attached.
+              </p>
+              <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+                <tr>
+                  <td width="50%" style="padding:0 8px 12px 0;vertical-align:top;">
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f4f7f8;border:1px solid #d9e2ec;">
+                      <tr>
+                        <td style="padding:14px 16px;">
+                          <div style="font-size:12px;color:#52606d;">Jobs completed</div>
+                          <div class="kpi-value" style="font-size:28px;font-weight:bold;padding:4px 0;">{{ metrics.jobs_completed }}</div>
+                          <div class="{{ change_class(metrics.jobs_completed_change_pct) }}" style="font-size:13px;">
+                            {{ format_change(metrics.jobs_completed_change_pct) }} vs previous week
+                            ({{ metrics.jobs_completed_previous }})
+                          </div>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                  <td width="50%" style="padding:0 0 12px 8px;vertical-align:top;">
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f4f7f8;border:1px solid #d9e2ec;">
+                      <tr>
+                        <td style="padding:14px 16px;">
+                          <div style="font-size:12px;color:#52606d;">Open backlog</div>
+                          <div class="kpi-value" style="font-size:28px;font-weight:bold;padding:4px 0;">{{ metrics.open_backlog }}</div>
+                          <div class="{{ change_class(metrics.open_backlog_change_pct, invert=True) }}" style="font-size:13px;">
+                            {{ format_change(metrics.open_backlog_change_pct) }} vs previous week
+                            ({{ metrics.open_backlog_previous }})
+                          </div>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+                <tr>
+                  <td width="50%" style="padding:0 8px 12px 0;vertical-align:top;">
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f4f7f8;border:1px solid #d9e2ec;">
+                      <tr>
+                        <td style="padding:14px 16px;">
+                          <div style="font-size:12px;color:#52606d;">Average turnaround</div>
+                          <div class="kpi-value" style="font-size:28px;font-weight:bold;padding:4px 0;">{{ format_hours(metrics.avg_turnaround_hours) }} h</div>
+                          <div class="{{ change_class(metrics.avg_turnaround_change_pct, invert=True) }}" style="font-size:13px;">
+                            {{ format_change(metrics.avg_turnaround_change_pct) }} vs previous week
+                            · median {{ format_hours(metrics.median_turnaround_hours) }} h
+                          </div>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                  <td width="50%" style="padding:0 0 12px 8px;vertical-align:top;">
+                    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f4f7f8;border:1px solid #d9e2ec;">
+                      <tr>
+                        <td style="padding:14px 16px;">
+                          <div style="font-size:12px;color:#52606d;">Opened / high-priority open</div>
+                          <div class="kpi-value" style="font-size:28px;font-weight:bold;padding:4px 0;">{{ metrics.jobs_opened }} / {{ metrics.high_priority_open }}</div>
+                          <div style="font-size:13px;color:#52606d;">Work orders opened this week, and high-priority jobs still open</div>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:8px 28px 0;">
+              <h2 style="margin:0 0 8px;font-size:16px;">Jobs completed</h2>
+              <img src="{{ images.completions_trend }}" alt="Jobs completed by week" width="624" style="display:block;width:100%;max-width:624px;height:auto;border:0;">
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:20px 28px 0;">
+              <h2 style="margin:0 0 8px;font-size:16px;">Open backlog</h2>
+              <img src="{{ images.backlog_trend }}" alt="Open backlog at week end" width="624" style="display:block;width:100%;max-width:624px;height:auto;border:0;">
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:20px 28px 0;">
+              <h2 style="margin:0 0 8px;font-size:16px;">Turnaround</h2>
+              <img src="{{ images.turnaround_trend }}" alt="Average turnaround in hours" width="624" style="display:block;width:100%;max-width:624px;height:auto;border:0;">
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:20px 28px 0;">
+              <h2 style="margin:0 0 8px;font-size:16px;">Top issues by site</h2>
+              <img src="{{ images.issues_by_site }}" alt="Top issues opened this week by site" width="624" style="display:block;width:100%;max-width:624px;height:auto;border:0;">
+              <table width="100%" cellpadding="8" cellspacing="0" style="margin-top:12px;border-collapse:collapse;font-size:13px;">
+                <tr style="background:#0f6c6c;color:#ffffff;">
+                  <th align="left">Site</th>
+                  <th align="left">Issue</th>
+                  <th align="right">Opened</th>
+                </tr>
+                {% for item in metrics.top_issues_by_site[:8] %}
+                <tr style="background:{{ '#f4f7f8' if loop.index is odd else '#ffffff' }};">
+                  <td>{{ item.site }}</td>
+                  <td>{{ item.issue_category }}</td>
+                  <td align="right">{{ item.count }}</td>
+                </tr>
+                {% else %}
+                <tr>
+                  <td colspan="3">No work orders were opened this week.</td>
+                </tr>
+                {% endfor %}
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:20px 28px;">
+              <h2 style="margin:0 0 8px;font-size:16px;">Completions by site</h2>
+              <table width="100%" cellpadding="8" cellspacing="0" style="border-collapse:collapse;font-size:13px;">
+                <tr style="background:#0f6c6c;color:#ffffff;">
+                  <th align="left">Site</th>
+                  <th align="right">Jobs completed</th>
+                </tr>
+                {% for item in metrics.completions_by_site %}
+                <tr style="background:{{ '#f4f7f8' if loop.index is odd else '#ffffff' }};">
+                  <td>{{ item.site }}</td>
+                  <td align="right">{{ item.jobs_completed }}</td>
+                </tr>
+                {% else %}
+                <tr>
+                  <td colspan="2">No jobs were completed this week.</td>
+                </tr>
+                {% endfor %}
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td style="padding:16px 28px 24px;border-top:1px solid #d9e2ec;font-size:12px;color:#52606d;line-height:1.5;">
+              Figures cover Monday to Sunday. Open backlog counts work orders opened on or before Sunday that were still unfinished at the end of that day.
+              Turnaround is the time from open to completion for jobs finished during the week.
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+  <style>
+    .change-good { color: #0f6c6c; }
+    .change-bad { color: #9b2c2c; }
+    .change-flat { color: #52606d; }
+  </style>
+</body>
+</html>

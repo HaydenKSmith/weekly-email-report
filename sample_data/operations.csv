@@ -1,0 +1,452 @@
+work_order_id,site,opened_at,completed_at,status,issue_category,priority
+WO-0001,North Depot,2026-10-26 14:30:00,2026-10-27 23:09:15,completed,Parts delay,low
+WO-0002,Harbor Yard,2026-10-26 11:30:00,2026-10-28 09:18:00,completed,Safety,medium
+WO-0003,Ridge Plant,2026-10-26 14:15:00,2026-10-27 14:10:05,completed,Equipment,medium
+WO-0004,West Hub,2026-10-26 15:15:00,2026-10-27 08:16:35,completed,Safety,high
+WO-0005,Ridge Plant,2026-10-26 13:45:00,2026-10-29 10:47:50,completed,Equipment,low
+WO-0006,Ridge Plant,2026-10-26 08:15:00,2026-10-28 10:28:30,completed,Safety,medium
+WO-0007,Harbor Yard,2026-10-27 13:15:00,2026-10-29 08:05:37,completed,Parts delay,medium
+WO-0008,Ridge Plant,2026-10-27 11:45:00,2026-10-29 02:34:02,completed,Equipment,medium
+WO-0009,West Hub,2026-10-27 15:00:00,2026-10-28 22:58:19,completed,Parts delay,medium
+WO-0010,Harbor Yard,2026-10-27 12:30:00,2026-10-29 12:42:01,completed,Equipment,medium
+WO-0011,East Campus,2026-10-27 07:45:00,2026-11-02 11:44:46,completed,Access,medium
+WO-0012,Ridge Plant,2026-10-27 11:45:00,2026-10-29 04:26:29,completed,Parts delay,low
+WO-0013,East Campus,2026-10-27 09:45:00,2026-10-29 05:37:56,completed,Access,medium
+WO-0014,Harbor Yard,2026-10-27 09:15:00,2026-10-28 20:08:14,completed,Equipment,low
+WO-0015,East Campus,2026-10-27 15:30:00,2026-10-29 11:53:01,completed,Equipment,medium
+WO-0016,East Campus,2026-10-27 08:00:00,2026-10-28 16:13:23,completed,Safety,low
+WO-0017,West Hub,2026-10-28 10:45:00,2026-10-29 02:30:19,completed,Equipment,high
+WO-0018,Harbor Yard,2026-10-28 14:15:00,2026-10-29 13:32:38,completed,Equipment,high
+WO-0019,East Campus,2026-10-28 14:15:00,2026-10-29 08:42:15,completed,Equipment,high
+WO-0020,East Campus,2026-10-28 13:15:00,2026-10-29 12:21:14,completed,Access,medium
+WO-0021,Ridge Plant,2026-10-28 14:00:00,2026-11-01 08:43:45,completed,Safety,low
+WO-0022,North Depot,2026-10-28 14:00:00,2026-11-04 04:20:17,completed,Access,low
+WO-0023,West Hub,2026-10-28 16:15:00,2026-10-31 16:57:52,completed,Equipment,medium
+WO-0024,Ridge Plant,2026-10-29 08:30:00,2026-10-31 11:46:38,completed,Equipment,low
+WO-0025,West Hub,2026-10-29 09:00:00,2026-10-30 23:15:04,completed,Documentation,low
+WO-0026,Ridge Plant,2026-10-29 13:30:00,2026-10-31 03:08:29,completed,Parts delay,medium
+WO-0027,Harbor Yard,2026-10-29 13:45:00,2026-11-01 04:34:07,completed,Equipment,medium
+WO-0028,Ridge Plant,2026-10-29 11:45:00,2026-10-31 20:27:38,completed,Documentation,low
+WO-0029,Harbor Yard,2026-10-29 16:45:00,2026-10-30 12:38:52,completed,Equipment,medium
+WO-0030,North Depot,2026-10-29 07:30:00,2026-10-31 11:57:20,completed,Documentation,medium
+WO-0031,Ridge Plant,2026-10-29 10:30:00,2026-10-31 00:48:31,completed,Equipment,medium
+WO-0032,West Hub,2026-10-30 09:00:00,2026-11-03 03:41:25,completed,Equipment,low
+WO-0033,Ridge Plant,2026-10-30 08:00:00,2026-10-31 01:58:03,completed,Parts delay,high
+WO-0034,Harbor Yard,2026-10-30 08:45:00,2026-10-30 18:55:04,completed,Equipment,medium
+WO-0035,East Campus,2026-10-30 07:45:00,2026-10-31 07:31:12,completed,Equipment,high
+WO-0036,Harbor Yard,2026-10-30 13:45:00,2026-10-31 21:37:16,completed,Documentation,medium
+WO-0037,North Depot,2026-10-30 08:30:00,2026-10-31 01:05:22,completed,Equipment,high
+WO-0038,Harbor Yard,2026-10-30 13:00:00,2026-11-02 08:43:12,completed,Equipment,medium
+WO-0039,West Hub,2026-10-30 13:00:00,2026-11-01 04:58:35,completed,Access,medium
+WO-0040,West Hub,2026-10-30 16:15:00,2026-10-31 14:51:48,completed,Equipment,medium
+WO-0041,Ridge Plant,2026-10-30 15:45:00,2026-11-01 02:33:44,completed,Safety,medium
+WO-0042,Harbor Yard,2026-10-31 09:15:00,2026-11-02 20:23:42,completed,Equipment,medium
+WO-0043,East Campus,2026-10-31 15:00:00,2026-11-01 02:46:58,completed,Equipment,high
+WO-0044,Ridge Plant,2026-11-01 16:30:00,2026-11-07 13:29:54,completed,Equipment,low
+WO-0045,Harbor Yard,2026-11-01 08:00:00,2026-11-02 21:57:30,completed,Access,medium
+WO-0046,North Depot,2026-11-01 16:30:00,2026-11-04 02:27:25,completed,Parts delay,low
+WO-0047,Harbor Yard,2026-11-02 12:45:00,2026-11-03 10:44:01,completed,Safety,medium
+WO-0048,North Depot,2026-11-02 11:00:00,2026-11-03 07:51:46,completed,Equipment,high
+WO-0049,West Hub,2026-11-02 07:15:00,2026-11-03 17:56:45,completed,Parts delay,medium
+WO-0050,North Depot,2026-11-02 15:15:00,2026-11-04 05:28:26,completed,Access,medium
+WO-0051,Ridge Plant,2026-11-02 12:00:00,2026-11-03 15:47:20,completed,Safety,low
+WO-0052,Ridge Plant,2026-11-02 08:30:00,2026-11-05 23:48:03,completed,Parts delay,low
+WO-0053,Ridge Plant,2026-11-02 10:45:00,2026-11-03 07:30:56,completed,Access,high
+WO-0054,East Campus,2026-11-02 11:30:00,2026-11-03 08:39:12,completed,Equipment,medium
+WO-0055,Harbor Yard,2026-11-02 12:30:00,2026-11-06 14:44:00,completed,Access,low
+WO-0056,Harbor Yard,2026-11-03 12:45:00,2026-11-04 16:16:14,completed,Documentation,high
+WO-0057,North Depot,2026-11-03 16:45:00,2026-11-04 20:17:37,completed,Equipment,medium
+WO-0058,East Campus,2026-11-03 08:00:00,2026-11-04 23:50:06,completed,Access,medium
+WO-0059,Ridge Plant,2026-11-03 16:45:00,2026-11-04 14:28:21,completed,Access,high
+WO-0060,East Campus,2026-11-03 14:00:00,2026-11-05 12:15:12,completed,Safety,medium
+WO-0061,West Hub,2026-11-03 14:45:00,2026-11-05 00:53:28,completed,Equipment,medium
+WO-0062,North Depot,2026-11-03 16:00:00,2026-11-05 22:39:58,completed,Safety,medium
+WO-0063,West Hub,2026-11-03 16:45:00,2026-11-05 21:29:41,completed,Access,medium
+WO-0064,Harbor Yard,2026-11-03 15:45:00,2026-11-04 02:30:20,completed,Parts delay,medium
+WO-0065,Harbor Yard,2026-11-03 07:30:00,2026-11-03 17:36:52,completed,Safety,high
+WO-0066,North Depot,2026-11-04 11:00:00,2026-11-04 22:29:16,completed,Parts delay,low
+WO-0067,West Hub,2026-11-04 10:30:00,2026-11-05 00:19:37,completed,Equipment,high
+WO-0068,North Depot,2026-11-04 09:30:00,2026-11-06 17:43:41,completed,Equipment,low
+WO-0069,North Depot,2026-11-04 07:45:00,2026-11-10 10:16:53,completed,Parts delay,low
+WO-0070,West Hub,2026-11-04 15:30:00,2026-11-05 05:13:36,completed,Equipment,high
+WO-0071,West Hub,2026-11-04 16:45:00,2026-11-05 10:18:51,completed,Parts delay,high
+WO-0072,West Hub,2026-11-04 13:30:00,2026-11-05 03:45:19,completed,Access,high
+WO-0073,West Hub,2026-11-05 08:00:00,2026-11-07 00:56:58,completed,Documentation,medium
+WO-0074,North Depot,2026-11-05 09:00:00,2026-11-07 08:17:41,completed,Parts delay,low
+WO-0075,Ridge Plant,2026-11-05 07:15:00,2026-11-06 23:23:28,completed,Parts delay,medium
+WO-0076,Ridge Plant,2026-11-05 16:00:00,2026-11-06 23:49:23,completed,Access,medium
+WO-0077,East Campus,2026-11-05 16:00:00,2026-11-08 06:10:11,completed,Safety,medium
+WO-0078,Ridge Plant,2026-11-05 08:45:00,2026-11-06 20:25:26,completed,Safety,medium
+WO-0079,Harbor Yard,2026-11-06 08:15:00,2026-11-08 10:37:04,completed,Access,low
+WO-0080,Harbor Yard,2026-11-06 11:15:00,2026-11-07 18:07:14,completed,Access,medium
+WO-0081,Ridge Plant,2026-11-06 12:30:00,2026-11-07 10:06:41,completed,Parts delay,medium
+WO-0082,East Campus,2026-11-06 12:15:00,2026-11-07 09:54:32,completed,Parts delay,high
+WO-0083,West Hub,2026-11-06 14:30:00,2026-11-07 12:41:35,completed,Safety,high
+WO-0084,Ridge Plant,2026-11-06 15:00:00,2026-11-09 22:38:47,completed,Safety,low
+WO-0085,West Hub,2026-11-06 16:00:00,2026-11-08 15:16:45,completed,Parts delay,medium
+WO-0086,North Depot,2026-11-07 08:30:00,2026-11-08 13:26:57,completed,Documentation,medium
+WO-0087,Ridge Plant,2026-11-07 10:00:00,2026-11-10 14:36:24,completed,Parts delay,low
+WO-0088,Harbor Yard,2026-11-07 14:15:00,2026-11-08 02:08:17,completed,Parts delay,high
+WO-0089,Harbor Yard,2026-11-08 15:45:00,2026-11-10 22:05:00,completed,Safety,medium
+WO-0090,Harbor Yard,2026-11-09 11:15:00,2026-11-10 08:05:58,completed,Equipment,high
+WO-0091,Ridge Plant,2026-11-09 11:00:00,2026-11-10 13:05:21,completed,Access,medium
+WO-0092,East Campus,2026-11-09 09:45:00,2026-11-16 21:44:39,completed,Parts delay,medium
+WO-0093,East Campus,2026-11-09 14:15:00,2026-11-10 11:45:22,completed,Safety,high
+WO-0094,East Campus,2026-11-09 13:45:00,2026-11-10 12:44:36,completed,Documentation,medium
+WO-0095,East Campus,2026-11-09 12:15:00,2026-11-11 04:27:43,completed,Equipment,medium
+WO-0096,Harbor Yard,2026-11-10 08:00:00,2026-11-11 05:27:18,completed,Equipment,high
+WO-0097,Harbor Yard,2026-11-10 10:00:00,2026-11-12 00:23:31,completed,Equipment,medium
+WO-0098,Ridge Plant,2026-11-10 12:45:00,2026-11-10 16:45:00,completed,Parts delay,high
+WO-0099,North Depot,2026-11-10 13:30:00,2026-11-11 10:40:28,completed,Equipment,medium
+WO-0100,North Depot,2026-11-10 14:45:00,2026-11-14 16:59:50,completed,Documentation,low
+WO-0101,Harbor Yard,2026-11-10 13:30:00,2026-11-11 18:56:26,completed,Equipment,medium
+WO-0102,North Depot,2026-11-10 10:45:00,2026-11-12 14:48:28,completed,Safety,medium
+WO-0103,North Depot,2026-11-11 12:45:00,2026-11-16 21:21:08,completed,Parts delay,low
+WO-0104,West Hub,2026-11-11 08:45:00,2026-11-11 18:40:09,completed,Parts delay,high
+WO-0105,Harbor Yard,2026-11-11 13:15:00,2026-11-12 07:27:08,completed,Access,high
+WO-0106,Harbor Yard,2026-11-11 07:15:00,2026-11-12 09:50:04,completed,Safety,high
+WO-0107,Ridge Plant,2026-11-11 13:15:00,2026-11-12 08:34:35,completed,Parts delay,low
+WO-0108,North Depot,2026-11-11 15:00:00,2026-11-14 14:00:52,completed,Equipment,low
+WO-0109,North Depot,2026-11-11 09:15:00,2026-11-12 19:27:38,completed,Equipment,medium
+WO-0110,West Hub,2026-11-11 15:00:00,2026-11-12 22:04:48,completed,Access,medium
+WO-0111,Ridge Plant,2026-11-12 10:00:00,2026-11-15 04:42:26,completed,Equipment,low
+WO-0112,Ridge Plant,2026-11-12 16:30:00,2026-11-13 10:23:21,completed,Safety,high
+WO-0113,North Depot,2026-11-12 16:15:00,2026-11-15 14:22:24,completed,Equipment,low
+WO-0114,East Campus,2026-11-12 16:30:00,2026-11-14 00:50:47,completed,Parts delay,low
+WO-0115,North Depot,2026-11-12 08:00:00,2026-11-14 00:53:06,completed,Equipment,medium
+WO-0116,Ridge Plant,2026-11-12 13:15:00,2026-11-13 19:45:49,completed,Documentation,medium
+WO-0117,Harbor Yard,2026-11-12 08:30:00,2026-11-13 04:28:43,completed,Parts delay,high
+WO-0118,North Depot,2026-11-12 08:00:00,2026-11-19 09:16:21,completed,Equipment,low
+WO-0119,Ridge Plant,2026-11-12 11:15:00,2026-11-19 19:03:14,completed,Equipment,low
+WO-0120,Harbor Yard,2026-11-12 15:30:00,2026-11-18 12:39:29,completed,Safety,medium
+WO-0121,Harbor Yard,2026-11-13 11:45:00,2026-11-14 04:03:00,completed,Access,medium
+WO-0122,West Hub,2026-11-13 12:45:00,2026-11-14 00:51:16,completed,Equipment,low
+WO-0123,Harbor Yard,2026-11-13 15:30:00,2026-11-14 02:19:01,completed,Safety,high
+WO-0124,Harbor Yard,2026-11-13 15:30:00,2026-11-22 19:20:27,completed,Equipment,low
+WO-0125,Harbor Yard,2026-11-13 08:45:00,2026-11-16 21:41:32,completed,Access,low
+WO-0126,Harbor Yard,2026-11-13 07:30:00,2026-11-15 02:00:19,completed,Parts delay,medium
+WO-0127,Harbor Yard,2026-11-14 16:45:00,2026-11-17 06:33:51,completed,Documentation,medium
+WO-0128,West Hub,2026-11-14 07:15:00,2026-11-16 00:49:33,completed,Safety,medium
+WO-0129,Ridge Plant,2026-11-14 12:15:00,2026-11-20 23:47:38,completed,Equipment,low
+WO-0130,West Hub,2026-11-15 13:30:00,2026-11-18 06:51:34,completed,Parts delay,low
+WO-0131,West Hub,2026-11-16 08:45:00,2026-11-20 16:20:11,completed,Equipment,medium
+WO-0132,North Depot,2026-11-16 16:00:00,2026-11-19 09:13:28,completed,Access,low
+WO-0133,East Campus,2026-11-16 11:30:00,2026-11-17 21:14:36,completed,Equipment,low
+WO-0134,West Hub,2026-11-16 10:30:00,2026-11-18 11:50:46,completed,Equipment,medium
+WO-0135,East Campus,2026-11-16 15:15:00,2026-11-18 08:01:44,completed,Access,medium
+WO-0136,West Hub,2026-11-16 14:30:00,2026-11-21 08:14:13,completed,Documentation,medium
+WO-0137,Ridge Plant,2026-11-16 14:15:00,2026-11-17 05:43:02,completed,Equipment,high
+WO-0138,North Depot,2026-11-17 11:00:00,2026-11-18 22:35:46,completed,Equipment,low
+WO-0139,North Depot,2026-11-17 15:30:00,2026-11-19 18:47:55,completed,Safety,medium
+WO-0140,East Campus,2026-11-17 12:45:00,2026-11-18 02:00:24,completed,Equipment,high
+WO-0141,Harbor Yard,2026-11-17 12:00:00,2026-11-21 16:00:22,completed,Parts delay,low
+WO-0142,North Depot,2026-11-17 15:30:00,2026-11-22 22:15:21,completed,Safety,low
+WO-0143,East Campus,2026-11-17 10:15:00,2026-11-19 09:41:54,completed,Documentation,medium
+WO-0144,Harbor Yard,2026-11-17 10:15:00,2026-11-17 21:50:39,completed,Equipment,medium
+WO-0145,Harbor Yard,2026-11-17 14:00:00,2026-11-18 03:37:51,completed,Parts delay,high
+WO-0146,Ridge Plant,2026-11-18 08:15:00,2026-11-19 23:05:03,completed,Equipment,low
+WO-0147,Ridge Plant,2026-11-18 12:00:00,2026-11-20 19:21:34,completed,Equipment,low
+WO-0148,North Depot,2026-11-18 13:15:00,2026-11-25 04:51:59,completed,Documentation,high
+WO-0149,Ridge Plant,2026-11-18 11:00:00,2026-11-19 11:12:58,completed,Access,low
+WO-0150,Harbor Yard,2026-11-18 11:30:00,2026-11-21 21:32:10,completed,Equipment,low
+WO-0151,Ridge Plant,2026-11-18 12:30:00,2026-11-20 01:47:31,completed,Safety,medium
+WO-0152,North Depot,2026-11-18 07:00:00,2026-11-18 16:57:17,completed,Equipment,high
+WO-0153,Harbor Yard,2026-11-18 08:45:00,2026-11-19 12:54:38,completed,Safety,medium
+WO-0154,North Depot,2026-11-18 08:45:00,2026-11-20 13:55:45,completed,Safety,medium
+WO-0155,North Depot,2026-11-18 09:00:00,2026-11-19 18:54:23,completed,Documentation,medium
+WO-0156,Ridge Plant,2026-11-19 12:15:00,2026-11-22 09:39:53,completed,Equipment,low
+WO-0157,Harbor Yard,2026-11-19 12:45:00,2026-11-28 09:54:16,completed,Access,low
+WO-0158,North Depot,2026-11-19 10:00:00,2026-11-21 13:07:25,completed,Safety,medium
+WO-0159,Harbor Yard,2026-11-19 12:30:00,2026-11-19 16:30:00,completed,Documentation,high
+WO-0160,North Depot,2026-11-19 15:00:00,2026-11-23 07:46:52,completed,Safety,low
+WO-0161,West Hub,2026-11-19 13:30:00,2026-11-22 04:15:05,completed,Parts delay,low
+WO-0162,Harbor Yard,2026-11-19 09:30:00,2026-11-21 05:54:50,completed,Documentation,low
+WO-0163,Harbor Yard,2026-11-19 14:00:00,2026-11-21 09:46:18,completed,Access,medium
+WO-0164,East Campus,2026-11-20 14:30:00,2026-11-22 08:20:18,completed,Access,medium
+WO-0165,East Campus,2026-11-20 11:30:00,2026-11-21 18:00:37,completed,Parts delay,low
+WO-0166,North Depot,2026-11-20 08:30:00,2026-11-22 07:28:08,completed,Access,medium
+WO-0167,West Hub,2026-11-20 14:30:00,2026-11-22 12:09:43,completed,Safety,medium
+WO-0168,Ridge Plant,2026-11-20 10:30:00,2026-11-22 13:47:45,completed,Parts delay,low
+WO-0169,Harbor Yard,2026-11-20 16:15:00,2026-11-26 00:46:43,completed,Parts delay,medium
+WO-0170,Harbor Yard,2026-11-20 15:15:00,2026-11-21 02:39:58,completed,Parts delay,high
+WO-0171,Harbor Yard,2026-11-20 08:00:00,2026-11-23 03:08:14,completed,Equipment,low
+WO-0172,West Hub,2026-11-21 09:45:00,2026-11-22 22:12:15,completed,Documentation,medium
+WO-0173,North Depot,2026-11-21 12:00:00,2026-11-23 06:06:46,completed,Safety,medium
+WO-0174,East Campus,2026-11-21 10:30:00,2026-11-22 08:46:03,completed,Safety,high
+WO-0175,Ridge Plant,2026-11-22 15:30:00,2026-11-24 09:27:24,completed,Access,low
+WO-0176,West Hub,2026-11-22 16:45:00,2026-11-24 02:10:43,completed,Documentation,medium
+WO-0177,Ridge Plant,2026-11-22 08:15:00,2026-11-24 01:25:50,completed,Equipment,medium
+WO-0178,Harbor Yard,2026-11-23 12:15:00,2026-11-28 14:11:25,completed,Parts delay,high
+WO-0179,West Hub,2026-11-23 07:15:00,2026-11-25 15:06:55,completed,Parts delay,low
+WO-0180,North Depot,2026-11-23 08:15:00,2026-11-26 23:56:57,completed,Equipment,low
+WO-0181,North Depot,2026-11-23 15:45:00,2026-11-26 12:50:04,completed,Equipment,low
+WO-0182,East Campus,2026-11-23 11:45:00,2026-11-24 09:51:55,completed,Equipment,high
+WO-0183,East Campus,2026-11-23 12:30:00,2026-11-24 16:14:01,completed,Parts delay,medium
+WO-0184,Harbor Yard,2026-11-23 07:30:00,2026-11-24 09:19:27,completed,Parts delay,high
+WO-0185,Harbor Yard,2026-11-23 08:15:00,2026-11-25 05:04:44,completed,Parts delay,medium
+WO-0186,Ridge Plant,2026-11-24 15:45:00,2026-11-25 02:29:26,completed,Parts delay,high
+WO-0187,North Depot,2026-11-24 11:15:00,2026-11-30 18:38:33,completed,Equipment,low
+WO-0188,Harbor Yard,2026-11-24 12:00:00,2026-11-25 21:40:45,completed,Safety,medium
+WO-0189,Harbor Yard,2026-11-24 14:45:00,2026-11-25 03:06:59,completed,Equipment,high
+WO-0190,Harbor Yard,2026-11-24 11:45:00,2026-11-26 00:31:38,completed,Safety,medium
+WO-0191,West Hub,2026-11-24 09:30:00,2026-11-24 20:16:49,completed,Access,medium
+WO-0192,Harbor Yard,2026-11-24 13:45:00,2026-11-27 23:08:59,completed,Equipment,low
+WO-0193,North Depot,2026-11-24 07:15:00,2026-11-26 04:02:32,completed,Equipment,medium
+WO-0194,North Depot,2026-11-24 08:45:00,2026-11-25 19:49:17,completed,Documentation,low
+WO-0195,West Hub,2026-11-24 16:15:00,2026-11-27 11:12:48,completed,Access,medium
+WO-0196,East Campus,2026-11-25 07:30:00,2026-11-26 22:32:42,completed,Access,low
+WO-0197,East Campus,2026-11-25 07:00:00,2026-11-28 03:46:00,completed,Safety,low
+WO-0198,East Campus,2026-11-25 15:15:00,2026-11-26 22:20:45,completed,Equipment,low
+WO-0199,Harbor Yard,2026-11-25 12:45:00,2026-11-27 13:26:40,completed,Documentation,medium
+WO-0200,Harbor Yard,2026-11-25 13:15:00,2026-11-27 05:47:34,completed,Access,low
+WO-0201,Harbor Yard,2026-11-25 07:45:00,2026-11-27 17:35:58,completed,Safety,low
+WO-0202,Ridge Plant,2026-11-25 07:00:00,2026-11-26 22:44:55,completed,Equipment,medium
+WO-0203,North Depot,2026-11-25 10:15:00,2026-11-26 17:18:42,completed,Documentation,low
+WO-0204,Harbor Yard,2026-11-26 11:30:00,2026-11-28 15:45:39,completed,Parts delay,medium
+WO-0205,Harbor Yard,2026-11-26 08:45:00,2026-11-28 08:38:25,completed,Safety,low
+WO-0206,Harbor Yard,2026-11-26 16:45:00,2026-11-28 05:50:23,completed,Documentation,medium
+WO-0207,Harbor Yard,2026-11-26 14:30:00,2026-11-30 11:05:22,completed,Safety,low
+WO-0208,Ridge Plant,2026-11-26 07:30:00,2026-11-27 20:21:23,completed,Safety,medium
+WO-0209,Ridge Plant,2026-11-26 15:45:00,2026-11-28 22:51:41,completed,Safety,medium
+WO-0210,East Campus,2026-11-26 09:30:00,2026-11-28 20:41:26,completed,Safety,low
+WO-0211,Ridge Plant,2026-11-27 08:30:00,2026-11-28 19:52:32,completed,Equipment,medium
+WO-0212,North Depot,2026-11-27 14:30:00,2026-11-29 21:51:56,completed,Access,medium
+WO-0213,North Depot,2026-11-27 15:45:00,2026-11-29 15:09:18,completed,Access,low
+WO-0214,Harbor Yard,2026-11-27 10:45:00,2026-11-27 16:03:40,completed,Parts delay,high
+WO-0215,West Hub,2026-11-27 12:15:00,2026-11-28 18:52:19,completed,Safety,high
+WO-0216,Harbor Yard,2026-11-27 07:00:00,2026-11-28 22:14:46,completed,Parts delay,medium
+WO-0217,North Depot,2026-11-27 09:00:00,2026-11-28 21:40:25,completed,Equipment,medium
+WO-0218,West Hub,2026-11-28 08:00:00,2026-11-28 12:44:35,completed,Access,medium
+WO-0219,Ridge Plant,2026-11-28 16:15:00,2026-12-01 21:08:45,completed,Safety,low
+WO-0220,Ridge Plant,2026-11-28 07:15:00,2026-12-01 03:08:48,completed,Documentation,low
+WO-0221,East Campus,2026-11-29 13:30:00,2026-12-01 04:22:57,completed,Safety,medium
+WO-0222,Harbor Yard,2026-11-29 08:45:00,2026-11-30 05:18:44,completed,Equipment,low
+WO-0223,Ridge Plant,2026-11-30 12:45:00,2026-12-01 09:42:06,completed,Parts delay,high
+WO-0224,East Campus,2026-11-30 16:45:00,2026-12-02 10:16:52,completed,Safety,medium
+WO-0225,North Depot,2026-11-30 10:45:00,2026-12-02 10:17:26,completed,Equipment,medium
+WO-0226,North Depot,2026-11-30 10:00:00,2026-12-03 13:09:33,completed,Parts delay,low
+WO-0227,East Campus,2026-11-30 16:00:00,2026-12-02 00:48:00,completed,Documentation,medium
+WO-0228,North Depot,2026-11-30 16:00:00,2026-12-03 11:54:57,completed,Safety,low
+WO-0229,North Depot,2026-11-30 08:00:00,2026-12-01 07:13:24,completed,Parts delay,high
+WO-0230,Harbor Yard,2026-11-30 10:45:00,2026-12-02 00:59:00,completed,Parts delay,medium
+WO-0231,Ridge Plant,2026-12-01 16:15:00,2026-12-02 06:10:24,completed,Safety,medium
+WO-0232,Harbor Yard,2026-12-01 14:00:00,2026-12-02 17:32:02,completed,Parts delay,medium
+WO-0233,Harbor Yard,2026-12-01 07:00:00,2026-12-02 04:47:48,completed,Equipment,high
+WO-0234,North Depot,2026-12-01 07:30:00,2026-12-10 01:12:52,completed,Equipment,low
+WO-0235,East Campus,2026-12-01 08:00:00,2026-12-02 19:53:21,completed,Documentation,medium
+WO-0236,East Campus,2026-12-01 12:45:00,2026-12-02 15:22:04,completed,Documentation,high
+WO-0237,Ridge Plant,2026-12-01 11:00:00,2026-12-02 20:15:46,completed,Documentation,medium
+WO-0238,East Campus,2026-12-02 08:30:00,2026-12-04 08:06:23,completed,Parts delay,medium
+WO-0239,North Depot,2026-12-02 10:45:00,2026-12-03 12:24:18,completed,Equipment,low
+WO-0240,Ridge Plant,2026-12-02 08:00:00,2026-12-04 10:07:21,completed,Documentation,medium
+WO-0241,East Campus,2026-12-02 12:45:00,2026-12-04 04:24:16,completed,Equipment,medium
+WO-0242,North Depot,2026-12-02 07:00:00,2026-12-05 05:42:28,completed,Access,low
+WO-0243,Ridge Plant,2026-12-02 11:30:00,2026-12-03 06:04:18,completed,Access,high
+WO-0244,East Campus,2026-12-02 14:15:00,2026-12-04 08:02:32,completed,Documentation,medium
+WO-0245,West Hub,2026-12-02 13:15:00,2026-12-03 12:07:47,completed,Safety,low
+WO-0246,East Campus,2026-12-03 10:00:00,2026-12-04 02:58:27,completed,Parts delay,high
+WO-0247,Harbor Yard,2026-12-03 07:45:00,2026-12-06 07:34:46,completed,Equipment,low
+WO-0248,West Hub,2026-12-03 14:45:00,2026-12-04 09:27:00,completed,Equipment,medium
+WO-0249,Ridge Plant,2026-12-03 10:15:00,2026-12-08 21:44:47,completed,Equipment,medium
+WO-0250,West Hub,2026-12-03 11:00:00,2026-12-04 15:51:52,completed,Parts delay,medium
+WO-0251,Harbor Yard,2026-12-03 14:15:00,2026-12-03 23:41:57,completed,Access,medium
+WO-0252,Harbor Yard,2026-12-03 10:00:00,2026-12-05 09:17:04,completed,Equipment,medium
+WO-0253,West Hub,2026-12-03 10:45:00,2026-12-04 18:46:43,completed,Documentation,medium
+WO-0254,East Campus,2026-12-04 13:45:00,2026-12-05 05:04:33,completed,Documentation,high
+WO-0255,Harbor Yard,2026-12-04 14:00:00,2026-12-06 08:59:51,completed,Access,medium
+WO-0256,West Hub,2026-12-04 14:30:00,2026-12-07 18:14:01,completed,Equipment,low
+WO-0257,North Depot,2026-12-04 14:45:00,2026-12-07 07:43:33,completed,Documentation,low
+WO-0258,North Depot,2026-12-04 15:30:00,2026-12-06 10:26:42,completed,Safety,medium
+WO-0259,Harbor Yard,2026-12-04 09:00:00,2026-12-05 03:39:48,completed,Documentation,medium
+WO-0260,Harbor Yard,2026-12-04 13:00:00,2026-12-06 16:46:01,completed,Parts delay,low
+WO-0261,Harbor Yard,2026-12-05 13:45:00,2026-12-06 08:46:15,completed,Equipment,high
+WO-0262,Harbor Yard,2026-12-06 16:15:00,2026-12-08 04:05:13,completed,Parts delay,medium
+WO-0263,Harbor Yard,2026-12-06 15:00:00,2026-12-07 11:10:41,completed,Access,high
+WO-0264,West Hub,2026-12-06 15:30:00,2026-12-07 07:04:35,completed,Equipment,medium
+WO-0265,Ridge Plant,2026-12-07 08:00:00,2026-12-08 00:54:17,completed,Access,high
+WO-0266,Ridge Plant,2026-12-07 08:00:00,2026-12-08 11:56:23,completed,Safety,high
+WO-0267,Harbor Yard,2026-12-07 16:00:00,2026-12-09 21:26:25,completed,Access,low
+WO-0268,West Hub,2026-12-07 14:00:00,2026-12-08 09:48:56,completed,Documentation,high
+WO-0269,Harbor Yard,2026-12-07 09:00:00,2026-12-10 09:43:10,completed,Documentation,medium
+WO-0270,Harbor Yard,2026-12-07 09:30:00,2026-12-09 07:05:57,completed,Equipment,medium
+WO-0271,North Depot,2026-12-07 10:15:00,2026-12-10 06:07:34,completed,Parts delay,low
+WO-0272,East Campus,2026-12-08 12:15:00,2026-12-11 06:11:39,completed,Parts delay,low
+WO-0273,Ridge Plant,2026-12-08 08:30:00,2026-12-09 01:57:50,completed,Documentation,medium
+WO-0274,Ridge Plant,2026-12-08 08:30:00,2026-12-10 21:37:21,completed,Equipment,low
+WO-0275,Ridge Plant,2026-12-08 12:30:00,2026-12-09 14:31:08,completed,Parts delay,high
+WO-0276,East Campus,2026-12-08 09:30:00,2026-12-08 23:19:34,completed,Equipment,medium
+WO-0277,North Depot,2026-12-08 15:45:00,2026-12-11 02:24:30,completed,Safety,medium
+WO-0278,Ridge Plant,2026-12-08 09:00:00,2026-12-10 06:19:39,completed,Documentation,low
+WO-0279,North Depot,2026-12-08 13:45:00,2026-12-09 05:24:01,completed,Safety,medium
+WO-0280,West Hub,2026-12-08 09:30:00,2026-12-09 23:57:58,completed,Equipment,low
+WO-0281,Harbor Yard,2026-12-08 13:15:00,2026-12-09 08:48:43,completed,Safety,high
+WO-0282,West Hub,2026-12-09 16:45:00,2026-12-10 07:23:57,completed,Equipment,high
+WO-0283,West Hub,2026-12-09 07:30:00,2026-12-11 23:46:34,completed,Equipment,low
+WO-0284,East Campus,2026-12-09 12:15:00,2026-12-12 00:13:35,completed,Parts delay,medium
+WO-0285,Harbor Yard,2026-12-09 14:00:00,2026-12-09 18:00:00,completed,Documentation,high
+WO-0286,North Depot,2026-12-09 13:00:00,2026-12-10 03:40:15,completed,Documentation,high
+WO-0287,Harbor Yard,2026-12-09 08:15:00,2026-12-17 06:37:54,completed,Equipment,low
+WO-0288,West Hub,2026-12-09 07:00:00,2026-12-10 19:28:22,completed,Access,medium
+WO-0289,East Campus,2026-12-09 10:30:00,2026-12-11 10:01:27,completed,Parts delay,medium
+WO-0290,Harbor Yard,2026-12-10 08:15:00,2026-12-13 06:53:17,completed,Equipment,low
+WO-0291,North Depot,2026-12-10 14:45:00,2026-12-11 20:33:14,completed,Equipment,medium
+WO-0292,North Depot,2026-12-10 13:15:00,2026-12-12 15:05:59,completed,Equipment,medium
+WO-0293,East Campus,2026-12-10 13:15:00,2026-12-12 00:32:59,completed,Access,low
+WO-0294,Harbor Yard,2026-12-10 13:30:00,2026-12-11 10:10:09,completed,Safety,medium
+WO-0295,West Hub,2026-12-10 13:15:00,2026-12-11 04:24:22,completed,Equipment,high
+WO-0296,Ridge Plant,2026-12-11 16:15:00,2026-12-12 01:45:54,completed,Access,high
+WO-0297,West Hub,2026-12-11 13:30:00,2026-12-11 18:48:05,completed,Equipment,medium
+WO-0298,Ridge Plant,2026-12-11 10:15:00,2026-12-13 02:02:58,completed,Documentation,medium
+WO-0299,Harbor Yard,2026-12-11 08:00:00,2026-12-15 14:39:45,completed,Safety,medium
+WO-0300,North Depot,2026-12-11 12:45:00,2026-12-13 06:19:29,completed,Equipment,medium
+WO-0301,West Hub,2026-12-11 08:15:00,2026-12-12 02:14:47,completed,Equipment,high
+WO-0302,North Depot,2026-12-11 11:15:00,2026-12-13 23:06:01,completed,Equipment,low
+WO-0303,North Depot,2026-12-11 15:30:00,2026-12-13 00:12:48,completed,Documentation,medium
+WO-0304,Harbor Yard,2026-12-12 11:45:00,2026-12-13 09:59:41,completed,Access,high
+WO-0305,North Depot,2026-12-12 09:45:00,2026-12-13 22:28:24,completed,Documentation,medium
+WO-0306,East Campus,2026-12-13 12:00:00,2026-12-15 18:37:34,completed,Access,medium
+WO-0307,Harbor Yard,2026-12-13 12:15:00,2026-12-13 21:59:42,completed,Equipment,high
+WO-0308,East Campus,2026-12-14 08:45:00,2026-12-16 07:16:39,completed,Equipment,low
+WO-0309,Harbor Yard,2026-12-14 15:15:00,2026-12-16 01:07:29,completed,Equipment,medium
+WO-0310,East Campus,2026-12-14 08:00:00,2026-12-16 13:47:51,completed,Safety,medium
+WO-0311,Harbor Yard,2026-12-14 13:45:00,2026-12-15 05:24:50,completed,Equipment,high
+WO-0312,East Campus,2026-12-14 15:00:00,2026-12-15 13:35:15,completed,Parts delay,medium
+WO-0313,Ridge Plant,2026-12-14 12:15:00,2026-12-17 15:28:19,completed,Safety,low
+WO-0314,Harbor Yard,2026-12-14 11:30:00,2026-12-15 10:05:56,completed,Safety,medium
+WO-0315,Harbor Yard,2026-12-15 15:00:00,2026-12-21 13:50:02,completed,Access,medium
+WO-0316,Ridge Plant,2026-12-15 15:00:00,2026-12-17 04:24:34,completed,Safety,low
+WO-0317,North Depot,2026-12-15 11:00:00,2026-12-22 01:41:10,completed,Equipment,high
+WO-0318,North Depot,2026-12-15 14:30:00,2026-12-17 09:27:12,completed,Documentation,medium
+WO-0319,East Campus,2026-12-15 16:00:00,2026-12-17 00:00:07,completed,Safety,medium
+WO-0320,West Hub,2026-12-15 13:30:00,2026-12-17 00:48:20,completed,Parts delay,medium
+WO-0321,West Hub,2026-12-15 07:45:00,2026-12-16 07:38:51,completed,Safety,low
+WO-0322,West Hub,2026-12-15 16:30:00,2026-12-16 10:17:24,completed,Equipment,high
+WO-0323,East Campus,2026-12-16 14:00:00,2026-12-18 00:12:49,completed,Documentation,low
+WO-0324,Harbor Yard,2026-12-16 12:00:00,2026-12-18 05:42:16,completed,Parts delay,low
+WO-0325,Ridge Plant,2026-12-16 14:45:00,2026-12-17 10:06:23,completed,Safety,high
+WO-0326,North Depot,2026-12-16 07:15:00,2026-12-18 22:42:02,completed,Parts delay,low
+WO-0327,Harbor Yard,2026-12-16 09:00:00,2026-12-19 02:00:22,completed,Parts delay,low
+WO-0328,Ridge Plant,2026-12-16 09:15:00,2026-12-18 23:26:54,completed,Access,low
+WO-0329,East Campus,2026-12-16 10:15:00,2026-12-20 07:19:36,completed,Equipment,low
+WO-0330,West Hub,2026-12-16 10:15:00,2026-12-22 19:20:48,completed,Safety,medium
+WO-0331,Ridge Plant,2026-12-16 12:45:00,2026-12-22 13:37:15,completed,Equipment,medium
+WO-0332,West Hub,2026-12-16 16:30:00,2026-12-18 03:20:47,completed,Equipment,medium
+WO-0333,Ridge Plant,2026-12-17 16:30:00,2026-12-18 22:59:57,completed,Access,low
+WO-0334,Ridge Plant,2026-12-17 07:00:00,2026-12-18 16:26:40,completed,Parts delay,low
+WO-0335,Harbor Yard,2026-12-17 07:15:00,2026-12-18 02:15:12,completed,Equipment,high
+WO-0336,Ridge Plant,2026-12-17 11:00:00,2026-12-18 13:02:46,completed,Documentation,medium
+WO-0337,North Depot,2026-12-17 07:45:00,2026-12-17 13:06:37,completed,Safety,low
+WO-0338,North Depot,2026-12-17 12:15:00,2026-12-19 15:54:53,completed,Equipment,low
+WO-0339,West Hub,2026-12-17 12:30:00,2026-12-19 04:12:42,completed,Equipment,medium
+WO-0340,West Hub,2026-12-17 09:15:00,2026-12-18 08:43:16,completed,Access,medium
+WO-0341,North Depot,2026-12-17 10:15:00,2026-12-18 20:31:52,completed,Safety,low
+WO-0342,West Hub,2026-12-17 09:45:00,2026-12-18 00:38:41,completed,Equipment,high
+WO-0343,West Hub,2026-12-18 08:30:00,2026-12-21 02:13:48,completed,Documentation,low
+WO-0344,Harbor Yard,2026-12-18 15:30:00,2026-12-21 14:38:40,completed,Access,low
+WO-0345,Harbor Yard,2026-12-18 09:00:00,2026-12-20 22:11:11,completed,Equipment,low
+WO-0346,Ridge Plant,2026-12-18 16:15:00,2026-12-25 07:48:09,completed,Safety,low
+WO-0347,North Depot,2026-12-18 09:15:00,2026-12-19 15:21:12,completed,Documentation,medium
+WO-0348,West Hub,2026-12-18 14:00:00,2026-12-19 13:09:29,completed,Parts delay,high
+WO-0349,Ridge Plant,2026-12-18 14:30:00,2026-12-22 10:54:48,completed,Documentation,low
+WO-0350,East Campus,2026-12-19 07:00:00,2026-12-20 12:32:52,completed,Equipment,medium
+WO-0351,Harbor Yard,2026-12-19 12:45:00,2026-12-21 07:00:14,completed,Equipment,medium
+WO-0352,Ridge Plant,2026-12-19 11:15:00,2026-12-20 05:55:38,completed,Safety,high
+WO-0353,East Campus,2026-12-20 11:45:00,2026-12-22 23:09:41,completed,Safety,low
+WO-0354,East Campus,2026-12-20 10:45:00,2026-12-21 05:22:02,completed,Safety,high
+WO-0355,North Depot,2026-12-20 10:00:00,2026-12-23 03:13:39,completed,Parts delay,low
+WO-0356,East Campus,2026-12-21 09:45:00,2026-12-22 20:47:06,completed,Equipment,high
+WO-0357,Harbor Yard,2026-12-21 10:30:00,2026-12-22 02:12:15,completed,Access,high
+WO-0358,East Campus,2026-12-21 09:15:00,2026-12-22 04:39:47,completed,Equipment,high
+WO-0359,East Campus,2026-12-21 09:15:00,2026-12-22 14:40:43,completed,Parts delay,medium
+WO-0360,Ridge Plant,2026-12-21 14:45:00,2026-12-23 10:22:22,completed,Documentation,medium
+WO-0361,North Depot,2026-12-21 15:00:00,2026-12-23 09:07:58,completed,Documentation,low
+WO-0362,Harbor Yard,2026-12-21 14:15:00,2026-12-29 16:21:05,completed,Documentation,low
+WO-0363,Ridge Plant,2026-12-21 07:00:00,2026-12-22 21:57:00,completed,Parts delay,low
+WO-0364,Harbor Yard,2026-12-21 13:15:00,2026-12-23 08:10:01,completed,Safety,medium
+WO-0365,Ridge Plant,2026-12-22 15:00:00,2026-12-23 03:36:37,completed,Equipment,medium
+WO-0366,Ridge Plant,2026-12-22 10:30:00,2026-12-23 20:16:17,completed,Safety,medium
+WO-0367,North Depot,2026-12-22 09:30:00,2026-12-28 20:15:26,completed,Access,high
+WO-0368,North Depot,2026-12-22 11:45:00,2026-12-24 05:33:18,completed,Safety,low
+WO-0369,East Campus,2026-12-22 13:30:00,2026-12-23 08:05:01,completed,Parts delay,high
+WO-0370,West Hub,2026-12-22 14:15:00,2026-12-25 05:25:09,completed,Documentation,low
+WO-0371,East Campus,2026-12-22 14:00:00,2026-12-23 22:58:29,completed,Safety,low
+WO-0372,Harbor Yard,2026-12-22 15:15:00,2026-12-23 15:52:42,completed,Documentation,medium
+WO-0373,West Hub,2026-12-22 09:00:00,2026-12-31 20:20:17,completed,Access,low
+WO-0374,Harbor Yard,2026-12-22 07:30:00,2026-12-23 06:26:20,completed,Equipment,medium
+WO-0375,Ridge Plant,2026-12-23 11:00:00,2026-12-25 02:06:29,completed,Safety,medium
+WO-0376,North Depot,2026-12-23 11:30:00,2026-12-24 21:02:35,completed,Equipment,medium
+WO-0377,Harbor Yard,2026-12-23 15:00:00,2026-12-28 22:15:39,completed,Parts delay,medium
+WO-0378,Ridge Plant,2026-12-23 16:00:00,2026-12-23 20:00:00,completed,Equipment,low
+WO-0379,East Campus,2026-12-23 08:00:00,2026-12-24 20:10:05,completed,Access,medium
+WO-0380,Ridge Plant,2026-12-23 10:00:00,2026-12-24 18:20:52,completed,Parts delay,high
+WO-0381,Harbor Yard,2026-12-23 13:00:00,2026-12-24 19:37:29,completed,Equipment,medium
+WO-0382,West Hub,2026-12-24 07:45:00,2026-12-26 09:27:19,completed,Equipment,low
+WO-0383,East Campus,2026-12-24 15:30:00,2026-12-27 03:53:08,completed,Safety,medium
+WO-0384,Harbor Yard,2026-12-24 09:45:00,2026-12-28 02:29:40,completed,Parts delay,low
+WO-0385,West Hub,2026-12-24 16:00:00,2026-12-27 08:09:11,completed,Equipment,medium
+WO-0386,Ridge Plant,2026-12-24 13:15:00,2026-12-24 23:11:55,completed,Safety,low
+WO-0387,East Campus,2026-12-24 11:45:00,2026-12-25 12:23:00,completed,Equipment,medium
+WO-0388,Harbor Yard,2026-12-25 11:00:00,2027-01-01 14:52:10,completed,Equipment,medium
+WO-0389,East Campus,2026-12-25 14:00:00,2026-12-26 23:37:25,completed,Parts delay,medium
+WO-0390,Harbor Yard,2026-12-25 07:00:00,2026-12-28 10:44:18,completed,Equipment,low
+WO-0391,West Hub,2026-12-25 16:00:00,2026-12-25 20:13:31,completed,Documentation,high
+WO-0392,Ridge Plant,2026-12-25 14:30:00,2026-12-26 13:55:29,completed,Documentation,medium
+WO-0393,Ridge Plant,2026-12-25 09:00:00,2027-01-01 11:51:23,completed,Equipment,low
+WO-0394,Harbor Yard,2026-12-25 15:45:00,2026-12-27 23:49:14,completed,Equipment,medium
+WO-0395,Harbor Yard,2026-12-25 16:30:00,2026-12-27 03:24:27,completed,Parts delay,medium
+WO-0396,East Campus,2026-12-25 15:30:00,2026-12-26 19:45:45,completed,Safety,medium
+WO-0397,Ridge Plant,2026-12-25 08:30:00,2026-12-26 06:56:51,completed,Parts delay,high
+WO-0398,East Campus,2026-12-26 12:15:00,2026-12-27 16:07:58,completed,Equipment,medium
+WO-0399,West Hub,2026-12-26 11:15:00,2026-12-27 12:20:20,completed,Parts delay,medium
+WO-0400,East Campus,2026-12-26 13:00:00,2026-12-27 13:38:49,completed,Documentation,medium
+WO-0401,West Hub,2026-12-27 08:00:00,2026-12-28 10:36:47,completed,Parts delay,medium
+WO-0402,West Hub,2026-12-28 11:45:00,2026-12-29 18:15:35,completed,Access,medium
+WO-0403,Ridge Plant,2026-12-28 15:15:00,2026-12-31 02:12:28,completed,Documentation,medium
+WO-0404,West Hub,2026-12-28 08:00:00,2026-12-29 07:55:44,completed,Safety,medium
+WO-0405,North Depot,2026-12-28 10:45:00,2026-12-30 20:01:31,completed,Safety,low
+WO-0406,East Campus,2026-12-28 13:30:00,2027-01-03 20:54:10,completed,Equipment,high
+WO-0407,North Depot,2026-12-28 13:30:00,2026-12-30 17:02:00,completed,Parts delay,low
+WO-0408,East Campus,2026-12-28 13:45:00,2026-12-29 18:07:55,completed,Parts delay,medium
+WO-0409,Harbor Yard,2026-12-28 09:00:00,2026-12-29 20:02:00,completed,Parts delay,low
+WO-0410,Harbor Yard,2026-12-28 16:00:00,2026-12-30 04:12:11,completed,Access,medium
+WO-0411,North Depot,2026-12-29 08:45:00,2026-12-29 19:09:05,completed,Parts delay,medium
+WO-0412,Harbor Yard,2026-12-29 16:30:00,2026-12-31 07:14:23,completed,Documentation,medium
+WO-0413,East Campus,2026-12-29 13:15:00,2026-12-31 18:36:34,completed,Access,medium
+WO-0414,Ridge Plant,2026-12-29 07:00:00,2027-01-01 11:05:06,completed,Documentation,low
+WO-0415,Ridge Plant,2026-12-29 12:30:00,2026-12-30 03:02:49,completed,Parts delay,high
+WO-0416,Harbor Yard,2026-12-29 12:45:00,2027-01-02 02:19:20,completed,Access,low
+WO-0417,East Campus,2026-12-29 07:00:00,2026-12-30 11:25:17,completed,Access,medium
+WO-0418,North Depot,2026-12-29 14:15:00,2026-12-31 02:23:18,completed,Equipment,medium
+WO-0419,East Campus,2026-12-30 10:30:00,2026-12-31 03:09:11,completed,Parts delay,high
+WO-0420,Harbor Yard,2026-12-30 10:00:00,2027-01-01 11:38:15,completed,Equipment,medium
+WO-0421,Ridge Plant,2026-12-30 09:15:00,2026-12-31 02:08:51,completed,Parts delay,high
+WO-0422,North Depot,2026-12-30 15:15:00,2027-01-01 11:12:12,completed,Equipment,medium
+WO-0423,East Campus,2026-12-30 11:15:00,2026-12-31 17:06:44,completed,Safety,medium
+WO-0424,Harbor Yard,2026-12-30 11:30:00,2026-12-31 22:08:10,completed,Parts delay,medium
+WO-0425,West Hub,2026-12-30 12:15:00,2027-01-01 10:49:42,completed,Equipment,medium
+WO-0426,North Depot,2026-12-30 12:45:00,2026-12-31 17:20:56,completed,Documentation,high
+WO-0427,Ridge Plant,2026-12-30 16:30:00,2027-01-02 14:21:23,completed,Access,low
+WO-0428,North Depot,2026-12-31 07:30:00,2027-01-01 09:13:14,completed,Access,medium
+WO-0429,West Hub,2026-12-31 11:30:00,2027-01-01 22:24:15,completed,Equipment,medium
+WO-0430,Ridge Plant,2026-12-31 09:15:00,2027-01-02 01:08:54,completed,Documentation,medium
+WO-0431,North Depot,2026-12-31 15:00:00,2026-12-31 22:52:06,completed,Safety,high
+WO-0432,Ridge Plant,2026-12-31 15:45:00,2027-01-02 16:19:50,completed,Access,low
+WO-0433,Ridge Plant,2026-12-31 16:30:00,2027-01-01 15:59:24,completed,Equipment,medium
+WO-0434,East Campus,2026-12-31 10:30:00,2027-01-01 14:54:08,completed,Access,medium
+WO-0435,East Campus,2026-12-31 07:15:00,2027-01-01 09:31:56,completed,Access,medium
+WO-0436,West Hub,2026-12-31 11:00:00,2027-01-02 11:24:26,completed,Parts delay,low
+WO-0437,Harbor Yard,2026-12-31 10:45:00,2027-01-03 00:38:35,completed,Parts delay,low
+WO-0438,North Depot,2027-01-01 10:15:00,2027-01-02 08:34:56,completed,Documentation,high
+WO-0439,Ridge Plant,2027-01-01 12:00:00,2027-01-03 07:25:00,completed,Documentation,medium
+WO-0440,West Hub,2027-01-01 14:45:00,2027-01-02 19:05:03,completed,Access,high
+WO-0441,North Depot,2027-01-01 12:30:00,,open,Equipment,low
+WO-0442,East Campus,2027-01-01 16:00:00,2027-01-03 08:02:19,completed,Documentation,low
+WO-0443,Ridge Plant,2027-01-01 16:45:00,2027-01-02 22:44:41,completed,Safety,low
+WO-0444,Ridge Plant,2027-01-01 10:00:00,2027-01-03 08:13:45,completed,Documentation,low
+WO-0445,Harbor Yard,2027-01-01 07:15:00,,open,Access,low
+WO-0446,Harbor Yard,2027-01-01 07:30:00,2027-01-03 14:50:47,completed,Parts delay,low
+WO-0447,Harbor Yard,2027-01-02 14:00:00,,open,Access,low
+WO-0448,Harbor Yard,2027-01-02 09:30:00,,open,Documentation,medium
+WO-0449,East Campus,2027-01-03 12:30:00,,open,Parts delay,high
+WO-0450,North Depot,2027-01-03 07:00:00,,open,Safety,medium
+WO-0451,West Hub,2027-01-03 09:00:00,,open,Documentation,low
