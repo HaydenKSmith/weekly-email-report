@@ -2,6 +2,18 @@
 
 A scheduled Python job that reads a team's operations spreadsheet, calculates weekly KPIs, and emails a consistent Monday summary with charts and an Excel workbook.
 
+![Weekly operations report for 21–27 December 2026](docs/weekly_operations_report.png)
+
+## Quick start on Windows
+
+Python 3.10 or later is required ([python.org](https://www.python.org/downloads/)).
+
+Double-click `run.bat` in the repository folder. It creates a virtual environment in `.venv`, installs the package, and builds the report for the sample data without sending any email.
+
+When it finishes, open `output\weekly_operations_report.html`.
+
+The rest of this README describes the project in detail, including manual setup for Windows, Linux and macOS.
+
 The figures in this repository describe work orders across several sites: jobs completed, open backlog, turnaround time, and the most common issues at each site. The same pattern fits any operations extract that records when work opened, when it closed, where it happened, and what kind of issue it was.
 
 ## The problem
@@ -262,6 +274,12 @@ To confirm the task without sending mail, run the same program with `--dry-run` 
 The example reads `sample_data/operations.xlsx` from the repository. For a live extract, store the file in a private location the workflow can download, or run the job on a machine that already has the spreadsheet.
 
 The schedule file lives in `docs/` so a public clone does not attempt to send mail until you opt in.
+
+## Related projects
+
+- [outlook-calendar-to-excel](https://github.com/HaydenKSmith/outlook-calendar-to-excel): Refresh an Excel planning workbook from a shared Outlook calendar.
+- [excel-report-automation](https://github.com/HaydenKSmith/excel-report-automation): Consolidate weekly site timesheets from several Excel workbooks into one validated master workbook.
+- [excel-to-powerbi](https://github.com/HaydenKSmith/excel-to-powerbi): Clean a messy Excel operations workbook with Power Query and build a star-schema Power BI dashboard.
 
 ## License
 
