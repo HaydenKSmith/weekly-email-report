@@ -1,0 +1,43 @@
+# Example GitHub Actions schedule for the weekly operations email.
+# Copy this file to .github/workflows/weekly-report.yml after adding the
+# repository secrets listed below. It is kept in docs/ so a public clone
+# does not try to send mail on a timer.
+#
+# Required repository secrets:
+#   SMTP_HOST, SMTP_PORT, SMTP_USER, SMTP_PASSWORD,
+#   EMAIL_FROM, EMAIL_TO
+#
+# The workflow checks out the repo, installs the package, and sends the
+# report for the most recently completed Monday–Sunday week.
+
+name: Weekly operations report
+
+on:
+  schedule:
+    # 07:00 UTC every Monday.
+    - cron: "0 7 * * 1"
+  workflow_dispatch:
+
+jobs:
+  send-report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e .
+      - name: Send weekly report
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          SMTP_USE_TLS: "true"
+          EMAIL_FROM: ${{ secrets.EMAIL_FROM }}
+          EMAIL_TO: ${{ secrets.EMAIL_TO }}
+          REPORT_DATA_PATH: sample_data/operations.xlsx
+        run: weekly-report --data sample_data/operations.xlsx
